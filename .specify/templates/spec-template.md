@@ -5,6 +5,11 @@
 **Status**: Draft  
 **Input**: User description: "$ARGUMENTS"
 
+## Phase Context (Constitution Compliance)
+- **Phase**: [I (CLI) | II (Full-Stack) | III (AI Agent) | IV (Local K8s) | V (Cloud Dapr)]
+- **User Isolation**: MUST be scoped to user_id
+- **Interaction Model**: [CLI | HTTP API | MCP Tool]
+
 ## User Scenarios & Testing *(mandatory)*
 
 <!--

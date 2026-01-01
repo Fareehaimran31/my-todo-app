@@ -31,7 +31,23 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+### I. SDD Compliance
+- [ ] Is this plan generated via sp.plan?
+- [ ] Are all tasks referenced in tasks.md?
+
+### II. Architecture & Tech Stack
+- [ ] Does it follow Hexagonal Architecture (Domain isolation)?
+- [ ] Does it use the Mandatory Stack (FastAPI, Next.js, UV, SQLModel)?
+- [ ] Is it stateless (JWT/Dapr State)?
+
+### III. Security & Isolation
+- [ ] Is every operation scoped to user_id?
+- [ ] Are secrets managed via env/Dapr?
+
+### IV. Infrastructure (Phases IV-V)
+- [ ] Are Dapr building blocks used for infra abstraction?
+- [ ] Is the infrastructure declarative (Helm/Docker)?
+- [ ] Is MCP used for agent interaction?
 
 ## Project Structure
 
